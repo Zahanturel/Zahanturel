@@ -1,8 +1,9 @@
 # Zahan Turel
 
-Backend and distributed systems engineer. Go, Java, Python. Based in Surat, India. Open to remote roles.
+Backend and distributed systems engineer. Go, Java, Python. Based in Surat, India.
 
-I build infrastructure: data pipelines that survive dirty inputs, cryptographic authorization for autonomous agents, and observability that makes failures legible.
+I build infrastructure: data pipelines that survive dirty inputs, cryptographic authorization for autonomous agents, and observability that makes failures legible. 
+I like to figure things out.
 
 ---
 
