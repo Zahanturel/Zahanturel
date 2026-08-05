@@ -18,7 +18,7 @@ I like to figure things out.
 
 ## ADTP / Zerith
 
-**[zahanturel/adtp](https://github.com/Zahanturel/adtp)** — Agent Delegation and Trust Protocol. Apache 2.0. Provisional patents filed (India, US).
+**[zahanturel/adtp](https://github.com/Zahanturel/adtp)** — Agent Delegation and Trust Protocol. Apache 2.0. Provisional patent filed (India).
 
 Cryptographic identity and delegation for AI agents. A single Go binary implementing:
 
@@ -42,7 +42,7 @@ The design problem: as agents delegate work to sub-agents, authority must attenu
 
 **Records digitization for Zoroastrian fire temples** — Recipient, Emergent Ventures grant (2026).
 - [gotiadarian.com](https://gotiadarian.com) — live archive, proof of concept
-- WhatsApp-native booking and ceremony management system (Python, FastAPI, PostgreSQL, WhatsApp Cloud API). 115 tests passing.
+- WhatsApp-native booking and ceremony management system (Python, FastAPI, PostgreSQL, WhatsApp Cloud API)
 - Second deployment in progress
 
 **[practical-exam-system](https://github.com/Zahanturel/practical-exam-system)** — Constraint-satisfaction assignment engine for examination scheduling.
