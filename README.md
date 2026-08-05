@@ -44,7 +44,7 @@ The design problem: as agents delegate work to sub-agents, authority must attenu
 - WhatsApp-native booking and ceremony management system (Python, FastAPI, PostgreSQL, WhatsApp Cloud API). 115 tests passing.
 - Second deployment in progress
 
-**[practical-exam-system](https://github.com/Zahanturel/practical-exam-system)** — Constraint-satisfaction assignment engine for examination scheduling. Live and in use at Sarvajanik College of Engineering and Technology.
+**[practical-exam-system](https://github.com/Zahanturel/practical-exam-system)** — Constraint-satisfaction assignment engine for examination scheduling.
 
 **[quarkus-structured-logging](https://github.com/Zahanturel/quarkus-structured-logging)** — Reference implementation of a production MDC logging contract for Quarkus. Fluent Bit to OpenSearch 2.x, docker-compose.
 
