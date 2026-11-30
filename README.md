@@ -10,6 +10,8 @@ Website: [zahanturel.pages.dev](https://zahanturel.pages.dev) · [LinkedIn](http
 
 **One platform for everything Parsi Zoroastrian.**
 
+On the Parsi calendar on the wall, our parents write down every event and every prayer. Every fire temple still keeps the Roj Mah chopro. Our trusts are still run the old way. I'm building what comes next: one platform with all of it, for every Parsi Zoroastrian.
+
 - **The app**: today's date, calendars and prayers
 - **Events** and a **marketplace** for the community
 - **Fire temples**: find one, ask for prayers
@@ -28,12 +30,15 @@ Supported by an Emergent Ventures grant (2026). More on the [website](https://za
 ## Community sites
 
 - [Modi Atash Behram](https://zahanturel.github.io/dn-modi-atash-behram/): institutional site and digital archive of a Surat fire temple
+- [Dadar Athornan Institute](https://dadarathornaninstitute.org/): a website for the institute
 
 ## Open source
 
+1,198 contributions on GitHub in the last year, according to GitHub: 770 commits, 27 pull requests and 18 issues.
+
 | Project | Contribution | Status |
 |---|---|---|
-| [quarkusio/quarkus](https://github.com/quarkusio/quarkus/pull/54038) | Flat-field MDC support in JSON logging (`mdc.flat-fields`) | Merged |
+| [quarkusio/quarkus](https://github.com/quarkusio/quarkus/pull/54038) | 5 merged pull requests, including flat-field MDC support in JSON logging (`mdc.flat-fields`) | Merged |
 
 ## Experience
 
