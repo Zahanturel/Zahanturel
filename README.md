@@ -20,6 +20,15 @@ On the Parsi calendar on the wall, our parents write down every event and every 
 
 Supported by an Emergent Ventures grant (2026). More on the [website](https://zahanturel.pages.dev).
 
+## Products and tools
+
+Private for now, so no links:
+
+- **Vault**: a personal secrets manager built so the server never sees what is stored.
+- **Trust accounts**: statutory accounts for public charitable trusts, built around the Bombay Public Trusts Act.
+- **Parsi Knowledge Graph**: a verified, sourced archive of Parsi and Zoroastrian people, institutions, objects and traditions.
+- **PDA engine**: estimating and vessel boarding forms for Indian ship agents, working locally first.
+
 ## Other projects
 
 - **[adtp](https://github.com/Zahanturel/adtp)**: cryptographic identity and delegation for AI agents. An agent can pass on part of its authority but never more than it has, and access can be revoked completely. A single Go program, Apache 2.0. [Landing page](https://zahanturel.github.io/adtp)
@@ -42,4 +51,9 @@ Supported by an Emergent Ventures grant (2026). More on the [website](https://za
 
 ## Experience
 
-**Backend engineering intern, Multiplus Financial Services** (Jan–Jun 2026). Java, Quarkus, MySQL, OpenSearch: a data ingestion pipeline handling 17M+ records, a fund ranking engine, an ELK/OpenSearch logging stack, and multi-factor authentication.
+**Backend engineering intern, Multiplus Financial Services** (January to June 2026). Java, Quarkus, MySQL and OpenSearch.
+
+- A data ingestion pipeline handling more than 17 million records, with de-duplication and a full audit trail
+- A composite fund ranking engine
+- A production logging and monitoring stack on ELK and OpenSearch, with structured logs
+- Multi-factor authentication with one-time codes (TOTP)
