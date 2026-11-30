@@ -6,15 +6,17 @@ Website: [zahanturel.pages.dev](https://zahanturel.pages.dev) · [LinkedIn](http
 
 ---
 
-## What I'm working on now
+## What I'm building
 
-**Digitizing community workflows** for Zoroastrian fire temples, supported by an Emergent Ventures grant (2026).
+**One platform for everything Parsi Zoroastrian.**
 
-- **[Mobed Diary](https://github.com/Zahanturel/agyary)**: a calendar and booking tool for priests (mobeds). Shahenshahi, Kadmi and Gregorian calendars, memorial dates worked out from a date of death, and WhatsApp reminders for families who agreed.
-- **The Parsi app**: for families. Today's date, prayers, finding a fire temple, and requesting prayers that the priest confirms.
-- **[Goti Adarian](https://gotiadarian.com)**: a live records archive for a fire temple in Surat.
+- **The app**: today's date, calendars and prayers
+- **Events** and a **marketplace** for the community
+- **Fire temples**: find one, ask for prayers
+- **[Mobed Diary](https://github.com/Zahanturel/agyary)**: bookings and a calendar for priests
+- **[Goti Adarian](https://gotiadarian.com)**: a live records archive for a fire temple in Surat
 
-More on the [website](https://zahanturel.pages.dev).
+Supported by an Emergent Ventures grant (2026). More on the [website](https://zahanturel.pages.dev).
 
 ## Other projects
 
