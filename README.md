@@ -10,7 +10,9 @@ Website: [zahanturel.pages.dev](https://zahanturel.pages.dev) · [LinkedIn](http
 
 **One platform for everything Parsi Zoroastrian.**
 
-On the Parsi calendar on the wall, our parents write down every event and every prayer. Every fire temple still keeps the Roj Mah chopro. Our trusts are still run the old way. I'm building what comes next: one platform with all of it, for every Parsi Zoroastrian.
+To this day, our parents write every event and every prayer on the Parsi calendar that hangs on the wall. Every fire temple still keeps the Roj Mah chopro. Our trusts are still run the old way. I'm building what comes next: one platform with all of it, for every Parsi Zoroastrian.
+
+**I want to see our community together, in harmony.**
 
 - **The app**: today's date, calendars and prayers
 - **Events** and a **marketplace** for the community
