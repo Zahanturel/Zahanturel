@@ -2,54 +2,29 @@
 
 **Builder and entrepreneur. I build products around ideas I believe in.**
 
-Website: [zahanturel.pages.dev](https://zahanturel.pages.dev) · [LinkedIn](https://www.linkedin.com/in/zahanturel/)
+[**Website**](https://zahanturel.pages.dev) · [LinkedIn](https://www.linkedin.com/in/zahanturel/)
 
 ---
 
-## What I'm building
+## Selected work
 
-**One platform for everything Parsi Zoroastrian.**
+**Engineering projects (open source)**
 
-To this day, our parents write every event and every prayer on the Parsi calendar that hangs on the wall. Every fire temple still keeps the Roj Mah chopro. Our trusts are still run the old way. I'm building what comes next: one platform with all of it, for every Parsi Zoroastrian.
+- **[adtp](https://github.com/Zahanturel/adtp)**: cryptographic identity and delegation for AI agents. An agent can pass on part of its authority but never more than it has, and access can be revoked completely. A single Go program, Apache 2.0. [Landing page](https://zahanturel.github.io/adtp)
+- **[local-ai-os](https://github.com/Zahanturel/local-ai-os)**: an AI workspace that runs on your own computer and asks for approval before it acts.
+- **[quarkus-structured-logging](https://github.com/Zahanturel/quarkus-structured-logging)**: a production logging setup for Quarkus services feeding OpenSearch.
+- **[profit-engine](https://github.com/Zahanturel/profit-engine)**: an automated trading bot for Delta Exchange perpetuals, with paper trading and Telegram alerts.
 
-**I want to see our community together, in harmony.**
-
-- **The app**: today's date, calendars and prayers
-- **Events** and a **marketplace** for the community
-- **Fire temples**: find one, ask for prayers
-- **[Mobed Diary](https://github.com/Zahanturel/agyary)**: bookings and a calendar for priests
-- **[Goti Adarian](https://gotiadarian.com)**: a live records archive for a fire temple in Surat
-
-Supported by an Emergent Ventures grant (2026). More on the [website](https://zahanturel.pages.dev).
-
-## Products and tools
-
-Private for now, so no links:
+**Products (private, described only)**
 
 - **Vault**: a personal secrets manager built so the server never sees what is stored.
 - **Trust accounts**: statutory accounts for public charitable trusts, built around the Bombay Public Trusts Act.
 - **Parsi Knowledge Graph**: a verified, sourced archive of Parsi and Zoroastrian people, institutions, objects and traditions.
 - **PDA engine**: estimating and vessel boarding forms for Indian ship agents, working locally first.
 
-## Other projects
-
-- **[adtp](https://github.com/Zahanturel/adtp)**: cryptographic identity and delegation for AI agents. An agent can pass on part of its authority but never more than it has, and access can be revoked completely. A single Go program, Apache 2.0. [Landing page](https://zahanturel.github.io/adtp)
-- **[local-ai-os](https://github.com/Zahanturel/local-ai-os)**: an AI workspace that runs on your own computer and asks for approval before it acts.
-- **[profit-engine](https://github.com/Zahanturel/profit-engine)**: an automated trading bot for Delta Exchange perpetuals, with paper trading and Telegram alerts.
-- **[quarkus-structured-logging](https://github.com/Zahanturel/quarkus-structured-logging)**: a production logging setup for Quarkus services feeding OpenSearch.
-
-## Community sites
-
-- [Modi Atash Behram](https://zahanturel.github.io/dn-modi-atash-behram/): institutional site and digital archive of a Surat fire temple
-- [Dadar Athornan Institute](https://dadarathornaninstitute.org/): a website for the institute
-
 ## Open source
 
-1,198 contributions on GitHub in the last year, according to GitHub: 770 commits, 27 pull requests and 18 issues.
-
-| Project | Contribution | Status |
-|---|---|---|
-| [quarkusio/quarkus](https://github.com/quarkusio/quarkus/pull/54038) | 5 merged pull requests, including flat-field MDC support in JSON logging (`mdc.flat-fields`) | Merged |
+Merged contributions to [Quarkus](https://quarkus.io), the Java framework: [see the list](https://github.com/quarkusio/quarkus/pulls?q=is%3Apr+author%3AZahanturel+is%3Amerged). They include flat-field MDC support in JSON logging.
 
 ## Experience
 
@@ -59,3 +34,18 @@ Private for now, so no links:
 - A composite fund ranking engine
 - A production logging and monitoring stack on ELK and OpenSearch, with structured logs
 - Multi-factor authentication with one-time codes (TOTP)
+
+## Now building
+
+**One platform for everything Parsi Zoroastrian**: an app, events, a marketplace, fire temples and tools for priests. Supported by an Emergent Ventures grant (2026). [Mobed Diary](https://github.com/Zahanturel/agyary) (for priests) and the [Goti Adarian](https://gotiadarian.com) records archive are the first parts. The full story is on the [website](https://zahanturel.pages.dev).
+
+## Stack
+
+**Languages** Go · Java · Python · TypeScript · SQL
+**Backend** Quarkus · FastAPI · PostgreSQL · MySQL
+**Infrastructure** OpenSearch · Fluent Bit · Docker · Cloudflare · GitHub Actions
+**Security** Ed25519 · UCAN · capability-based authorization
+
+---
+
+To learn more or get in touch, start at the [website](https://zahanturel.pages.dev), or reach me on [LinkedIn](https://www.linkedin.com/in/zahanturel/).
